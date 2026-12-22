@@ -44,6 +44,7 @@ Have you found something that makes Pest more awesome? Make a PR and add it to t
 - [Slim Plugin](https://github.com/nekofar/pest-plugin-slim)
 - [Given, When, Then Plugin](https://github.com/milroyfraser/pest-plugin-gwt)
 - [Hyperf Plugin](https://github.com/friendsofhyperf/pest-plugin-hyperf)
+- [HTML Assertions Plugin](https://github.com/sorge-it/phpunit-pest-html-assertions) - Checks rendered HTML with CSS selectors, with PHPStan rules and a Rector rule.
 
 ## IDE
 
